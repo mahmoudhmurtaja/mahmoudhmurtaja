@@ -22,7 +22,7 @@ Booking and payment platforms, admin systems and APIs, and fast company websites
 
 #### Stack
 
-| | |
+| Area | Tools |
 |---|---|
 | **Backend** | C# · ASP.NET Core MVC & Web API · Entity Framework Core · LINQ |
 | **Data** | SQL Server · MySQL · EF Core migrations |
