@@ -34,7 +34,7 @@ booking and payment platforms, admin systems and APIs, and fast company websites
 
 #### Work
 
-Selected projects are on my **[portfolio](https://murtaja.pages.dev)**. Client code stays private; **[FAST — Web Management System](https://github.com/mahmoudhmurtaja/fast-web-management-system)** is an open example of how I structure an ASP.NET Core MVC system.
+Selected projects are on my **[portfolio](https://murtaja.pages.dev)**. **[FAST — Web Management System](https://github.com/mahmoudhmurtaja/fast-web-management-system)** is an open example of how I structure an ASP.NET Core MVC system.
 
 I also mentor ASP.NET Core developers at **Masar**: milestones, code reviews and the pull-request workflow.
 
