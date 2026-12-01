@@ -5,20 +5,20 @@
 
 ### Hi, I'm Mahmoud.
 
-I build complete web systems on **ASP.NET Core**, from the database and business rules to the screens people use.
-Booking and payment platforms, admin systems and APIs, and fast company websites, for clients from Australia to the Middle East.
+I build complete web systems on **ASP.NET Core**, from the database and business rules to the screens people use:
+booking and payment platforms, admin systems and APIs, and fast company websites. I work remotely with clients worldwide.
 
-**[Portfolio](https://murtaja.pages.dev)** · **[LinkedIn](https://www.linkedin.com/in/mahmoudhmurtaja)** · **[Email](mailto:mahmoudhmurtaja@gmail.com)**
+**[Portfolio](https://murtaja.pages.dev)** · **[LinkedIn](https://www.linkedin.com/in/mahmoudhmurtaja)** · **[WhatsApp](https://wa.me/972592166243)** · **[Email](mailto:mahmoudhmurtaja@gmail.com)**
 
 ---
 
 #### How I build
 
-- **Clean Architecture** — separate layers, dependencies point inward, business rules in plain C# that are testable without a database.
-- **Safe payments** — Stripe Checkout with signed webhooks, refunds and wallet credit.
-- **Permissions that hold** — ASP.NET Core Identity, role and permission matrix (RBAC), SMS OTP.
-- **Work that runs on its own** — Hangfire background jobs, Serilog logging.
-- **Tests that keep it honest** — xUnit; 270+ automated tests on my latest system.
+- **Clean Architecture** — clear layers with dependencies pointing inward, so business rules stay in plain C# and can be tested without a database.
+- **Secure online payments** — checkout, verified payment notifications and refunds, with the payment provider that fits the project.
+- **Access that holds** — sign-in, roles and fine-grained permissions on ASP.NET Core Identity.
+- **Work that runs on its own** — scheduled background jobs and structured logging.
+- **Tests that keep it honest** — automated tests on every system; 270+ on my latest one.
 
 #### Stack
 
@@ -27,18 +27,15 @@ Booking and payment platforms, admin systems and APIs, and fast company websites
 | **Backend** | C# · ASP.NET Core MVC & Web API · Entity Framework Core · LINQ |
 | **Data** | SQL Server · MySQL · EF Core migrations |
 | **Architecture** | Clean Architecture · DDD · SOLID · Dependency Injection · Multi-tenancy (ABP) |
-| **Integrations** | Stripe · Firebase FCM · SMS & email providers · REST APIs |
+| **Quality & tooling** | xUnit · Hangfire · Serilog · Swagger · Git & code review |
+| **Integrations** | Payment gateways · Push notifications · SMS & email · REST APIs |
 | **Frontend** | HTML · CSS · JavaScript · jQuery · Bootstrap · Astro · Tailwind CSS |
 | **Learning now** | Angular |
 
-#### Recent work
+#### Work
 
-- **Lala Driving School** (Australia) — online booking and payments with Admin, Instructor and Student portals. ASP.NET Core (.NET 10), Stripe, SMS OTP, xUnit.
-- **Iqraa Academy** — admin system and API for a learning app: students, payments and notifications.
-- **Raingate Services** (Australia) — a fast company website, 100 in every Lighthouse category on mobile.
+Selected projects are on my **[portfolio](https://murtaja.pages.dev)**. Client code stays private; **[FAST — Web Management System](https://github.com/mahmoudhmurtaja/fast-web-management-system)** is an open example of how I structure an ASP.NET Core MVC system.
 
-Client code is private. **[FAST — Web Management System](https://github.com/mahmoudhmurtaja/fast-web-management-system)** is an open example of how I structure an ASP.NET Core MVC system.
+I also mentor ASP.NET Core developers at **Masar**: milestones, code reviews and the pull-request workflow.
 
-I also mentor ASP.NET Core developers at **Masar**: milestones, code reviews and pull-request workflow.
-
-<sub>Based in Gaza · working remotely with clients worldwide</sub>
+<sub>Working remotely with clients worldwide</sub>
